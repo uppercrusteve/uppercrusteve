@@ -116,6 +116,11 @@ python cover.py score --doc fixtures/good.md          # PASS, 退出 0
 python provlint.py digest.md --raw raw.json --today 2026-11-29
 ```
 
+
+### [skillcast](https://github.com/uppercrusteve/skillcast)
+
+一份 skill 源文，投到多个 agent 工具的目标格式，并且**丢字段这件事必须留痕**。夜班流水线 2026-11-29 自动产出，未过人工过目。
+
 <!-- autopub:end -->
 
 ## 抓取与清洗

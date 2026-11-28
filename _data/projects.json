@@ -88,5 +88,11 @@
     "group": "夜班",
     "tests": 22,
     "blurb": "给 markdown 摘要做出处体检：每条判断必须带 `owner/repo` 和抓取日期，且引用要能在当天的采集记录里"
+  },
+  {
+    "repo": "skillcast",
+    "group": "夜班",
+    "tests": 28,
+    "blurb": "一份 skill 源文，投到多个 agent 工具的目标格式，并且**丢字段这件事必须留痕**"
   }
 ]
