@@ -107,6 +107,15 @@ python agentrun.py --json -- python -c "print('hi')"
 python cover.py score --doc fixtures/good.md          # PASS, 退出 0
 ```
 
+
+### [digest-provenance](https://github.com/uppercrusteve/digest-provenance)
+
+给 markdown 摘要做出处体检：每条判断必须带 `owner/repo` 和抓取日期，且引用要能在当天的采集记录里查到。夜班流水线 2026-11-29 自动产出，未过人工过目。
+
+```bash
+python provlint.py digest.md --raw raw.json --today 2026-11-29
+```
+
 <!-- autopub:end -->
 
 ## 抓取与清洗

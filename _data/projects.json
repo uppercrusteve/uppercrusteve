@@ -82,5 +82,11 @@
     "group": "夜班",
     "tests": 18,
     "blurb": "「反例要占三成」这句话谁都会说，没人量过"
+  },
+  {
+    "repo": "digest-provenance",
+    "group": "夜班",
+    "tests": 22,
+    "blurb": "给 markdown 摘要做出处体检：每条判断必须带 `owner/repo` 和抓取日期，且引用要能在当天的采集记录里"
   }
 ]
