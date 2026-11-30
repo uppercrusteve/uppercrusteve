@@ -94,5 +94,11 @@
     "group": "夜班",
     "tests": 28,
     "blurb": "一份 skill 源文，投到多个 agent 工具的目标格式，并且**丢字段这件事必须留痕**"
+  },
+  {
+    "repo": "endpoint-contract",
+    "group": "夜班",
+    "tests": 39,
+    "blurb": "skill 只要联网，就得先交契约：端点、鉴权、限流、验证日期"
   }
 ]

@@ -121,6 +121,15 @@ python provlint.py digest.md --raw raw.json --today 2026-11-29
 
 一份 skill 源文，投到多个 agent 工具的目标格式，并且**丢字段这件事必须留痕**。夜班流水线 2026-11-29 自动产出，未过人工过目。
 
+
+### [endpoint-contract](https://github.com/uppercrusteve/endpoint-contract)
+
+skill 只要联网，就得先交契约：端点、鉴权、限流、验证日期。没验过的标 `untested`，自己写 `validated` 不算。夜班流水线 2026-12-01 自动产出，未过人工过目。
+
+```bash
+python contract.py check fixtures/good.json --today 2026-11-25
+```
+
 <!-- autopub:end -->
 
 ## 抓取与清洗
