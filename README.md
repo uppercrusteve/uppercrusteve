@@ -130,6 +130,15 @@ skill 只要联网，就得先交契约：端点、鉴权、限流、验证日�
 python contract.py check fixtures/good.json --today 2026-11-25
 ```
 
+
+### [nocover-diff](https://github.com/uppercrusteve/nocover-diff)
+
+重写上游 skill 之前先算一遍：本地到底比上游多了什么，还缺什么。同名不等于可以覆盖。夜班流水线 2026-12-01 自动产出，未过人工过目。
+
+```bash
+python nocover.py plan --local fixtures/local.json --upstream fixtures/upstream.json --today 2026-11-25
+```
+
 <!-- autopub:end -->
 
 ## 抓取与清洗

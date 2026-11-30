@@ -100,5 +100,11 @@
     "group": "夜班",
     "tests": 39,
     "blurb": "skill 只要联网，就得先交契约：端点、鉴权、限流、验证日期"
+  },
+  {
+    "repo": "nocover-diff",
+    "group": "夜班",
+    "tests": 30,
+    "blurb": "重写上游 skill 之前先算一遍：本地到底比上游多了什么，还缺什么"
   }
 ]
