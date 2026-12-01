@@ -139,6 +139,15 @@ python contract.py check fixtures/good.json --today 2026-11-25
 python nocover.py plan --local fixtures/local.json --upstream fixtures/upstream.json --today 2026-11-25
 ```
 
+
+### [citecheck](https://github.com/uppercrusteve/citecheck)
+
+`upstream.md` 最容易写成一段漂亮的自我说明：借了谁、什么许可、我们改了哪儿，全是形容词。 真正能核的只有一样——**指到上游的那个文件，点得开**。这个工具只查这件事。夜班流水线 2026-12-02 自动产出，未过人工过目。
+
+```bash
+python -m citecheck check upstream.md          # 查一个文件，目录里自带一份可直接跑
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达

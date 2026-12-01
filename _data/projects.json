@@ -106,5 +106,11 @@
     "group": "夜班",
     "tests": 30,
     "blurb": "重写上游 skill 之前先算一遍：本地到底比上游多了什么，还缺什么"
+  },
+  {
+    "repo": "citecheck",
+    "group": "夜班",
+    "tests": 25,
+    "blurb": "`upstream."
   }
 ]
