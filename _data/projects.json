@@ -112,5 +112,11 @@
     "group": "夜班",
     "tests": 25,
     "blurb": "`upstream."
+  },
+  {
+    "repo": "cutbench",
+    "group": "夜班",
+    "tests": 37,
+    "blurb": "砍东西最省事的办法是拍脑袋，最贵的办法是砍错"
   }
 ]

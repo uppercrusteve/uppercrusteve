@@ -148,6 +148,15 @@ python nocover.py plan --local fixtures/local.json --upstream fixtures/upstream.
 python -m citecheck check upstream.md          # 查一个文件，目录里自带一份可直接跑
 ```
 
+
+### [cutbench](https://github.com/uppercrusteve/cutbench)
+
+砍东西最省事的办法是拍脑袋，最贵的办法是砍错。这个工具要求每一次「砍」都带对照 eval： 每条规则要能在保留样本上证明自己没误杀，还要能独立砍掉至少一条本该砍的条目。撑不住就降级、就删。夜班流水线 2026-12-02 自动产出，未过人工过目。
+
+```bash
+python -m cutbench run packs/good.json          # 账本，通过退出 0
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
