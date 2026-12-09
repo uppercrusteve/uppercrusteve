@@ -164,15 +164,9 @@ python -m cutbench run packs/good.json          # 账本，通过退出 0
 GitHub 每天都有新的中文 agent skill 包冒出来，大多数只活在时间线里。这一段每天 06:17 扫一遍，只留过门的：描述带中文和 skill/技能、近 60 天推过、≥30 星、非 fork/归档，按技能相关度和新鲜度排，一天最多进五条。同一仓 14 天冷却，star 不涨两成不重复上；区块保留最近七天、最多十五条，旧的自然沉底。只抄仓库自己写的简介和 GitHub 字段，判断留给人，**未过人工过目**。
 
 <!-- skillradar:start -->
-最近 7 天过门条目，按上榜时间倒序 · 抓取日期 2026-12-08（北京时间）· 规则见 [`.github/workflows/skill-radar.yml`](./.github/workflows/skill-radar.yml) 和 SKILL.md。**未过人工过目**，点开自己判断。
+最近 7 天过门条目，按上榜时间倒序 · 抓取日期 2026-12-09（北京时间）· 规则见 [`.github/workflows/skill-radar.yml`](./.github/workflows/skill-radar.yml) 和 SKILL.md。**未过人工过目**，点开自己判断。
 
-- **[alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)** — Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX…（★31335 · MIT · 最后推送 2026-11-23）
-- **[titanwings/distilly](https://github.com/titanwings/distilly)** — Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Coll…（★26961 · MIT · 最后推送 2026-10-13）
-- **[yang0/handraw-style](https://github.com/yang0/handraw-style)** — 手绘风格编号画廊与双语提示词 Skill（★8393 · 许可证不明 · 最后推送 2026-11-30）
-- **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui)** — UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, c…（★4142 · MIT · 最后推送 2026-11-30）
-- **[Jesseovo/last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn)** — 给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、C…（★2294 · 许可证不明 · 最后推送 2026-11-24）
-- **[jasonbitsmith/muse-skills](https://github.com/jasonbitsmith/muse-skills)** — 300 条 Muse 技能：每条一句话痛点 + 三步做法，点开就能用（★930 · 无许可证 · 最后推送 2026-10-20）
-- **[zhikunqingtao/zhikuncode](https://github.com/zhikunqingtao/zhikuncode)** — Codex/Claude Code/Cursor的开源增强版，专注一句话实现复杂长程任务（教育、编程、办公、生活、娱乐、游戏）。部署在你自己的服务器上，团队用浏览器打开就能编程——…（★552 · MIT · 最后推送 2026-11-30）
+最近七天没有过门条目；已记录的仓库 star 没涨两成不会重复上榜。
 <!-- skillradar:end -->
 
 ## 抓取与清洗
