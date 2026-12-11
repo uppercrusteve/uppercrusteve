@@ -164,7 +164,7 @@ python -m cutbench run packs/good.json          # 账本，通过退出 0
 GitHub 每天都有新的中文 agent skill 包冒出来，大多数只活在时间线里。这一段每天 06:17 扫一遍，只留过门的：描述带中文和 skill/技能、近 60 天推过、≥30 星、非 fork/归档，按技能相关度和新鲜度排，一天最多进五条。同一仓 14 天冷却，star 不涨两成不重复上；区块保留最近七天、最多十五条，旧的自然沉底。只抄仓库自己写的简介和 GitHub 字段，判断留给人，**未过人工过目**。
 
 <!-- skillradar:start -->
-最近 7 天过门条目，按上榜时间倒序 · 抓取日期 2026-12-10（北京时间）· 规则见 [`.github/workflows/skill-radar.yml`](./.github/workflows/skill-radar.yml) 和 SKILL.md。**未过人工过目**，点开自己判断。
+最近 7 天过门条目，按上榜时间倒序 · 抓取日期 2026-12-11（北京时间）· 规则见 [`.github/workflows/skill-radar.yml`](./.github/workflows/skill-radar.yml) 和 SKILL.md。**未过人工过目**，点开自己判断。
 
 最近七天没有过门条目；已记录的仓库 star 没涨两成不会重复上榜。
 <!-- skillradar:end -->
