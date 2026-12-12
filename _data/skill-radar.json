@@ -55,7 +55,17 @@
       "desc": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
       "license": "MIT",
       "pushed": "2026-10-13"
+    },
+    "aahl/skills": {
+      "first_seen": "2026-12-12",
+      "stars": 166,
+      "last_seen": "2026-12-12",
+      "reason": "new",
+      "desc": "AAHL's Agent Skills. 汇集了多种实用的智能体技能，涵盖Home Assistant智能家居控制、微软Edge TTS和智谱GLM-TTS文本转语音、DuckDuckGo搜索、DeepWiki文档检索、加密货币行情、天气预报、Lark/飞书、影视搜索、商品比价等功能",
+      "license": "MIT",
+      "pushed": "2026-12-11",
+      "full_name": "aahl/skills"
     }
   },
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
