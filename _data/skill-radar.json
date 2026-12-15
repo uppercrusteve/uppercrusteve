@@ -34,11 +34,13 @@
     },
     "jasonbitsmith/muse-skills": {
       "first_seen": "2026-12-01",
-      "stars": 930,
-      "last_seen": "2026-12-01",
+      "stars": 1453,
+      "last_seen": "2026-12-16",
       "desc": "300 条 Muse 技能：每条一句话痛点 + 三步做法，点开就能用",
       "license": "",
-      "pushed": "2026-10-20"
+      "pushed": "2026-10-20",
+      "reason": "resurfaced",
+      "full_name": "jasonbitsmith/muse-skills"
     },
     "zhikunqingtao/zhikuncode": {
       "first_seen": "2026-12-01",
@@ -67,5 +69,5 @@
       "full_name": "aahl/skills"
     }
   },
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
 }
