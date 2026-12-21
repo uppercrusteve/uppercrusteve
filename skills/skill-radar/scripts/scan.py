@@ -18,6 +18,7 @@ There is no license gate: missing licenses are common in this genre and the
 license is printed on every line. Re-listing an already seen repository needs a
 20% star gain after a 14 day cool-off, so old news sinks by itself.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -35,10 +36,13 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+
 def _project_root() -> Path:
     """Work from the repo you are standing in; fall back to the skill's repo."""
     cwd = Path.cwd()
-    if (cwd / "README.md").is_file() and (cwd / ".github" / "workflows" / "skill-radar.yml").is_file():
+    if (cwd / "README.md").is_file() and (
+        cwd / ".github" / "workflows" / "skill-radar.yml"
+    ).is_file():
         return cwd
     return Path(__file__).resolve().parents[3]
 
@@ -229,7 +233,9 @@ def load_ledger() -> dict:
     return data
 
 
-def eligible_by_ledger(full: str, stars: int, now: datetime, seen: dict) -> tuple[bool, str]:
+def eligible_by_ledger(
+    full: str, stars: int, now: datetime, seen: dict
+) -> tuple[bool, str]:
     record = seen.get(full)
     if not record:
         return True, "new"
@@ -244,7 +250,14 @@ def eligible_by_ledger(full: str, stars: int, now: datetime, seen: dict) -> tupl
     return True, "resurfaced"
 
 
-def collect(token: str, *, limit: int, max_candidates: int, include_seen: bool, now: datetime | None = None) -> tuple[list[dict], dict, list[str]]:
+def collect(
+    token: str,
+    *,
+    limit: int,
+    max_candidates: int,
+    include_seen: bool,
+    now: datetime | None = None,
+) -> tuple[list[dict], dict, list[str]]:
     now = now or datetime.now(UTC8)
     ledger = load_ledger()
     seen = ledger["seen"]
@@ -261,7 +274,9 @@ def collect(token: str, *, limit: int, max_candidates: int, include_seen: bool, 
             full = item.get("full_name") or ""
             # keep the copy with the most recent push for duplicates
             old = merged.get(full)
-            if old is None or (item.get("pushed_at") or "") > (old.get("pushed_at") or ""):
+            if old is None or (item.get("pushed_at") or "") > (
+                old.get("pushed_at") or ""
+            ):
                 merged[full] = item
 
     for full in PINNED:
@@ -285,7 +300,9 @@ def collect(token: str, *, limit: int, max_candidates: int, include_seen: bool, 
         if not ok:
             continue
         full = item["full_name"]
-        ok, state = eligible_by_ledger(full, int(item.get("stargazers_count") or 0), now, seen)
+        ok, state = eligible_by_ledger(
+            full, int(item.get("stargazers_count") or 0), now, seen
+        )
         if not ok and not include_seen:
             continue
         item["_reason"] = state
@@ -296,7 +313,9 @@ def collect(token: str, *, limit: int, max_candidates: int, include_seen: bool, 
     candidates = candidates[:max_candidates]
 
     with ThreadPoolExecutor(max_workers=8) as pool:
-        skill_flags = list(pool.map(lambda i: has_skill_file(i["full_name"], token), candidates))
+        skill_flags = list(
+            pool.map(lambda i: has_skill_file(i["full_name"], token), candidates)
+        )
 
     for item, has_skill in zip(candidates, skill_flags):
         if has_skill:
@@ -308,7 +327,9 @@ def collect(token: str, *, limit: int, max_candidates: int, include_seen: bool, 
     for item in checked:
         full = item["full_name"]
         record = seen.get(full) or {"first_seen": now.date().isoformat(), "stars": 0}
-        record["stars"] = max(int(record.get("stars") or 0), int(item.get("stargazers_count") or 0))
+        record["stars"] = max(
+            int(record.get("stars") or 0), int(item.get("stargazers_count") or 0)
+        )
         record["last_seen"] = now.date().isoformat()
         record["reason"] = item["_reason"]
         record["desc"] = item.get("description") or ""
@@ -338,7 +359,9 @@ def recent_items(seen: dict, now: datetime) -> list[dict]:
                 "full_name": full,
                 "description": record.get("desc"),
                 "stargazers_count": record.get("stars") or 0,
-                "license": {"spdx_id": record["license"]} if record.get("license") else None,
+                "license": {"spdx_id": record["license"]}
+                if record.get("license")
+                else None,
                 "pushed_at": record.get("pushed"),
                 "_reason": record.get("reason") or "old",
                 "_last_seen": record.get("last_seen", ""),
@@ -361,7 +384,9 @@ def hydrate_recent(seen: dict, now: datetime, token: str) -> None:
         record["desc"] = item.get("description") or ""
         record["license"] = (item.get("license") or {}).get("spdx_id") or ""
         record["pushed"] = str(item.get("pushed_at") or "")[:10]
-        record["stars"] = max(int(record.get("stars") or 0), int(item.get("stargazers_count") or 0))
+        record["stars"] = max(
+            int(record.get("stars") or 0), int(item.get("stargazers_count") or 0)
+        )
 
 
 def render(items: list[dict], run_date: str, notes: list[str]) -> str:
@@ -379,7 +404,9 @@ def render(items: list[dict], run_date: str, notes: list[str]) -> str:
             license_name = "许可证不明"
         pushed = str(item.get("pushed_at") or "")[:10] or "未知"
         reason = item.get("_reason")
-        badge = "🆕 " if reason == "new" else "↻ 再上榜 " if reason == "resurfaced" else ""
+        badge = (
+            "🆕 " if reason == "new" else "↻ 再上榜 " if reason == "resurfaced" else ""
+        )
         lines.append(
             f"- {badge}**[{full}](https://github.com/{full})** — {desc}"
             f"（★{int(item.get('stargazers_count') or 0)} · {license_name} · 最后推送 {pushed}）"
@@ -400,7 +427,9 @@ def replace_block(text: str, body: str) -> str:
 
 def save_ledger(ledger: dict) -> None:
     LEDGER.parent.mkdir(parents=True, exist_ok=True)
-    LEDGER.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    LEDGER.write_text(
+        json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
 
 
 def load_fixture(path: Path) -> list[dict]:
@@ -416,9 +445,15 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--today", help="override run date (YYYY-MM-DD)")
     parser.add_argument("--limit", type=int, default=DEFAULT_LIMIT)
     parser.add_argument("--max-candidates", type=int, default=MAX_CANDIDATES)
-    parser.add_argument("--include-seen", action="store_true", help="ignore cool-off and growth")
-    parser.add_argument("--fixtures", type=Path, help="JSON list instead of live search")
-    parser.add_argument("--no-strict", action="store_true", help="exit 0 even if every search failed")
+    parser.add_argument(
+        "--include-seen", action="store_true", help="ignore cool-off and growth"
+    )
+    parser.add_argument(
+        "--fixtures", type=Path, help="JSON list instead of live search"
+    )
+    parser.add_argument(
+        "--no-strict", action="store_true", help="exit 0 even if every search failed"
+    )
     args = parser.parse_args(argv)
 
     run_date = args.today or today()
@@ -457,7 +492,9 @@ def main(argv: list[str] | None = None) -> int:
     if not README.is_file():
         print(f"no README at {README}", file=sys.stderr)
         return 2
-    README.write_text(replace_block(README.read_text(encoding="utf-8"), body), encoding="utf-8")
+    README.write_text(
+        replace_block(README.read_text(encoding="utf-8"), body), encoding="utf-8"
+    )
     if not args.fixtures:
         save_ledger(ledger)
     print(f"\nwrote {len(items)} item(s) to {README.name}", file=sys.stderr)

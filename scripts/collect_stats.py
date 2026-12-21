@@ -4,6 +4,7 @@ Reads the repository list, public metadata and the latest CI conclusion, then
 writes one SVG. No third-party badge services: the card is generated here so it
 keeps working when external endpoints are slow or blocked.
 """
+
 from __future__ import annotations
 
 import json
@@ -136,35 +137,63 @@ def main() -> int:
     ]
     for index, (value, label) in enumerate(stats):
         x = 36 + index * 300
-        parts.append(f'<text x="{x}" y="104" font-family="\'Microsoft YaHei\',sans-serif" font-size="19" font-weight="700" fill="{INK}">{value}</text>')
-        parts.append(f'<text x="{x}" y="{120}" font-family="\'Microsoft YaHei\',sans-serif" font-size="11" fill="{MUTED}">{label}</text>')
+        parts.append(
+            f'<text x="{x}" y="104" font-family="\'Microsoft YaHei\',sans-serif" font-size="19" font-weight="700" fill="{INK}">{value}</text>'
+        )
+        parts.append(
+            f'<text x="{x}" y="{120}" font-family="\'Microsoft YaHei\',sans-serif" font-size="11" fill="{MUTED}">{label}</text>'
+        )
 
     top = 158
     for index, (repo, blurb, tests, stars, ci, days) in enumerate(rows):
         y = top + index * 34
         if index % 2 == 0:
-            parts.append(f'<rect x="28" y="{y - 21}" width="1224" height="30" rx="5" fill="#131820"/>')
+            parts.append(
+                f'<rect x="28" y="{y - 21}" width="1224" height="30" rx="5" fill="#131820"/>'
+            )
         mark, color = {
             "success": ("✓", GREEN),
             "failure": ("✗", RED),
             "none": ("–", DIM),
         }.get(ci, ("·", DIM))
-        parts.append(f'<text x="40" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="13" font-weight="700" fill="{INK}">{repo}</text>')
-        parts.append(f'<text x="238" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="12" fill="{MUTED}">{blurb}</text>')
-        parts.append(f'<text x="1010" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="12" fill="{MUTED}" text-anchor="end">{tests} tests</text>')
-        parts.append(f'<text x="1090" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="12" fill="{MUTED}" text-anchor="end">{stars} ★</text>')
-        parts.append(f'<text x="1128" y="{y}" font-family="sans-serif" font-size="13" fill="{color}">{mark}</text>')
+        parts.append(
+            f'<text x="40" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="13" font-weight="700" fill="{INK}">{repo}</text>'
+        )
+        parts.append(
+            f'<text x="238" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="12" fill="{MUTED}">{blurb}</text>'
+        )
+        parts.append(
+            f'<text x="1010" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="12" fill="{MUTED}" text-anchor="end">{tests} tests</text>'
+        )
+        parts.append(
+            f'<text x="1090" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="12" fill="{MUTED}" text-anchor="end">{stars} ★</text>'
+        )
+        parts.append(
+            f'<text x="1128" y="{y}" font-family="sans-serif" font-size="13" fill="{color}">{mark}</text>'
+        )
         pushed = "今天" if days == 0 else f"{days} 天前"
-        parts.append(f'<text x="1224" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="11" fill="{DIM}" text-anchor="end">{pushed}</text>')
+        parts.append(
+            f'<text x="1224" y="{y}" font-family="\'Microsoft YaHei\',sans-serif" font-size="11" fill="{DIM}" text-anchor="end">{pushed}</text>'
+        )
 
-    parts.append(f'<text x="36" y="{height - 16}" font-family="\'Microsoft YaHei\',sans-serif" font-size="11" fill="{DIM}">测试数取自各仓库测试文件，CI 状态取自最近一次工作流运行；星标与推送时间为 GitHub API 实时值。</text>')
+    parts.append(
+        f'<text x="36" y="{height - 16}" font-family="\'Microsoft YaHei\',sans-serif" font-size="11" fill="{DIM}">测试数取自各仓库测试文件，CI 状态取自最近一次工作流运行；星标与推送时间为 GitHub API 实时值。</text>'
+    )
     parts.append("</svg>")
 
     hero = ROOT / "assets" / "hero.svg"
     if hero.is_file():
         text = hero.read_text(encoding="utf-8")
-        text = re.sub(r'(<text x="1206" y="132"[^>]*>)\d+(</text>)', rf"\g<1>{len(rows)}\g<2>", text)
-        text = re.sub(r'(<text x="1206" y="188"[^>]*>)\d+(</text>)', rf"\g<1>{tests_total}\g<2>", text)
+        text = re.sub(
+            r'(<text x="1206" y="132"[^>]*>)\d+(</text>)',
+            rf"\g<1>{len(rows)}\g<2>",
+            text,
+        )
+        text = re.sub(
+            r'(<text x="1206" y="188"[^>]*>)\d+(</text>)',
+            rf"\g<1>{tests_total}\g<2>",
+            text,
+        )
         hero.write_text(text, encoding="utf-8")
         print(f"updated hero.svg ({len(rows)} tools, {tests_total} tests)")
 

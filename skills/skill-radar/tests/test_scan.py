@@ -61,12 +61,18 @@ class LedgerTest(unittest.TestCase):
 
     def test_cooloff_blocks(self):
         seen = {"a/b": {"first_seen": "2026-11-25", "stars": 10}}
-        self.assertEqual(scan.eligible_by_ledger("a/b", 100, NOW, seen), (False, "cooling"))
+        self.assertEqual(
+            scan.eligible_by_ledger("a/b", 100, NOW, seen), (False, "cooling")
+        )
 
     def test_needs_twenty_percent_growth(self):
         seen = {"a/b": {"first_seen": "2026-10-01", "stars": 100}}
-        self.assertEqual(scan.eligible_by_ledger("a/b", 110, NOW, seen), (False, "no-growth"))
-        self.assertEqual(scan.eligible_by_ledger("a/b", 125, NOW, seen), (True, "resurfaced"))
+        self.assertEqual(
+            scan.eligible_by_ledger("a/b", 110, NOW, seen), (False, "no-growth")
+        )
+        self.assertEqual(
+            scan.eligible_by_ledger("a/b", 125, NOW, seen), (True, "resurfaced")
+        )
 
 
 class RecentTest(unittest.TestCase):
