@@ -184,6 +184,15 @@ python -m verbatim fixtures/good.md                    # 0
 python -m doneproof check examples/digest.spec.json         # 只判定，不盖章
 ```
 
+
+### [diagram-type-triage](https://github.com/uppercrusteve/diagram-type-triage)
+
+「画个图」这句话里缺的那一步：先定画哪种，再动手。判不出来就只问一个问题。夜班流水线 2026-12-10 自动产出，未过人工过目。
+
+```bash
+python triage.py "机房网络拓扑和跨区链路"
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
