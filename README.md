@@ -247,6 +247,15 @@ python claim_replay.py audit fixtures/good.md          # pass，退出码 0
 python iconstyle.py sample fixtures/corpus -o /tmp/style.json
 ```
 
+
+### [oncecycle](https://github.com/uppercrusteve/oncecycle)
+
+周期任务最贵的 bug 不是跑错，是**重跑**：发过的文章再发一遍、处理过的词再起草一遍、确认过的记录再覆盖一遍。 第二个来回之后，你分不清哪些是真做过、哪些是又做了一次。夜班流水线 2026-12-12 自动产出，未过人工过目。
+
+```bash
+python -m oncecycle run --state /tmp/s.json --feed /tmp/units.txt --sink /tmp/out.log
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
