@@ -211,6 +211,15 @@ python validated_gate.py scan examples
 python tier.py "Apache-2.0"
 ```
 
+
+### [single-source-forge](https://github.com/uppercrusteve/single-source-forge)
+
+一份 skill 单源，校验过了才分发成多个工具的变体。任何一处不合规，`dist/` 一个字节都不动。夜班流水线 2026-12-11 自动产出，未过人工过目。
+
+```bash
+python forge.py --source fixtures/source-full --check
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
