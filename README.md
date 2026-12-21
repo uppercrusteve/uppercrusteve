@@ -6,6 +6,19 @@
 
 工具全部 MIT、带测试、写明边界。哪个不好用或者数字不对，直接开 issue。
 
+## 先看常用的
+
+如果第一次来，不必从头翻夜班清单。这几个是有人真实使用、或上手成本最低的入口：
+
+- **[jd-qiandao-skill](https://github.com/uppercrusteve/jd-qiandao-skill)** — 给 AI Agent 用的京东签到、免费浏览任务与免费抽奖 skill；只认接口、余额和明细，把风控遮罩、假阳性与失败边界写进仓库。已有外部用户 star 与 fork。
+- **[zh-punct](https://github.com/uppercrusteve/zh-punct)** — 中文排版体检 CLI：只报机器判得准的标点形态问题，低误报，可接 pre-commit 与 GitHub Actions；`--fix` 只改无歧义项。
+- **[thesis-forge](https://github.com/uppercrusteve/thesis-forge)** — 把 Markdown 学位论文构建成通用中文高校格式的 A4 `.docx`，并顺手做标题、题注、引用与标点体检。
+- **[lottery-log](https://github.com/uppercrusteve/lottery-log)** — 记录双色球、大乐透与竞彩，开奖自动判奖；数据只存在你自己的私有仓，Web + Android。
+- **[高原徒步助手](https://uppercrusteve.github.io/ams-check/)** — 上高原前算净上升并走一遍 Lake Louise 自评，离线可用，数据只留本机。
+- **[agentrun](https://github.com/uppercrusteve/agentrun)** — 给 Agent 调外部命令的统一 JSON 信封：超时、截断、退出码与编码都有固定字段。
+
+想找特定场景的工具，可以按下面的「写作与文档 / 日常小工具 / 夜班流水线」浏览；也欢迎直接开 issue 说你卡在哪。
+
 [液态玻璃站](https://uppercrusteve.github.io/liquid-glass-profile/) · [夜班流水线](#夜班流水线) · [抓取与清洗](#抓取与清洗) · [写作与文档](#写作与文档) · [日常小工具](#日常小工具) · [开 issue](https://github.com/uppercrusteve/ams-check/issues)
 
 ## 夜班流水线
