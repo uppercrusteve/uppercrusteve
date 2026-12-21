@@ -118,5 +118,11 @@
     "group": "夜班",
     "tests": 37,
     "blurb": "砍东西最省事的办法是拍脑袋，最贵的办法是砍错"
+  },
+  {
+    "repo": "offline-lint",
+    "group": "夜班",
+    "tests": 22,
+    "blurb": "「自包含」在 README 里是形容词，在别人机器上是运气"
   }
 ]

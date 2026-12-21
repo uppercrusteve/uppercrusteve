@@ -157,6 +157,15 @@ python -m citecheck check upstream.md          # 查一个文件，目录里自�
 python -m cutbench run packs/good.json          # 账本，通过退出 0
 ```
 
+
+### [offline-lint](https://github.com/uppercrusteve/offline-lint)
+
+「自包含」在 README 里是形容词，在别人机器上是运气。 Mermaid 块要靠 mermaid.ink 才出图、脚本里 curl 内网地址、路径写死成 `D:/…`—— 作者本机一切正常，换台机器就只剩一屏灰字。这工具把这些查成退出码。夜班流水线 2026-12-09 自动产出，未过人工过目。
+
+```bash
+python -m offlinelint .                      # 扫当前目录
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
