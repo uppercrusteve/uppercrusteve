@@ -166,5 +166,11 @@
     "group": "夜班",
     "tests": 41,
     "blurb": "skill 越装越多之后，先坏的不是能力，是装载：三个 skill 的 description 都在喊「pdf 表格」，"
+  },
+  {
+    "repo": "claim-replay",
+    "group": "夜班",
+    "tests": 22,
+    "blurb": "「审完了」最省的写法是交一篇报告"
   }
 ]

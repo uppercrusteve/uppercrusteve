@@ -229,6 +229,15 @@ skill 越装越多之后，先坏的不是能力，是装载：三个 skill 的 
 python collision.py --root path/to/skills
 ```
 
+
+### [claim-replay](https://github.com/uppercrusteve/claim-replay)
+
+「审完了」最省的写法是交一篇报告。报告里全是加粗结论，一条命令都没有，读者想验就得自己重敲一遍 —— 多数时候没人敲，于是结论靠信任流通。夜班流水线 2026-12-12 自动产出，未过人工过目。
+
+```bash
+python claim_replay.py audit fixtures/good.md          # pass，退出码 0
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
