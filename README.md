@@ -220,6 +220,15 @@ python tier.py "Apache-2.0"
 python forge.py --source fixtures/source-full --check
 ```
 
+
+### [trigger-collision-lint](https://github.com/uppercrusteve/trigger-collision-lint)
+
+skill 越装越多之后，先坏的不是能力，是装载：三个 skill 的 description 都在喊「pdf 表格」，模型每次只能挑一个。这个检查器把触发词重叠算成分数，并列出被强势 skill 盖住的弱 skill。夜班流水线 2026-12-11 自动产出，未过人工过目。
+
+```bash
+python collision.py --root path/to/skills
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达

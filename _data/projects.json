@@ -160,5 +160,11 @@
     "group": "夜班",
     "tests": 40,
     "blurb": "一份 skill 单源，校验过了才分发成多个工具的变体"
+  },
+  {
+    "repo": "trigger-collision-lint",
+    "group": "夜班",
+    "tests": 41,
+    "blurb": "skill 越装越多之后，先坏的不是能力，是装载：三个 skill 的 description 都在喊「pdf 表格」，"
   }
 ]
