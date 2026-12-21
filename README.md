@@ -166,6 +166,15 @@ python -m cutbench run packs/good.json          # 账本，通过退出 0
 python -m offlinelint .                      # 扫当前目录
 ```
 
+
+### [verbatim](https://github.com/uppercrusteve/verbatim)
+
+摘要通病是形容词当证据：「显著提升」「高度一致」「相当扎实」。读完你不知道它究竟看到了什么， 也没法回去核对——因为根本没留下可回查的原文。 verbatim 把规矩压成一条：**每段结论至少挂一条逐字引用，引用的出处必须解析得开、原文必须真含这段话。**夜班流水线 2026-12-09 自动产出，未过人工过目。
+
+```bash
+python -m verbatim fixtures/good.md                    # 0
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
