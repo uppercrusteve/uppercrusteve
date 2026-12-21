@@ -175,6 +175,15 @@ python -m offlinelint .                      # 扫当前目录
 python -m verbatim fixtures/good.md                    # 0
 ```
 
+
+### [doneproof](https://github.com/uppercrusteve/doneproof)
+
+「做完了」是这套东西里最便宜的一句话：一行 `grep`、一句自评、一个勾选框，都能让它成立。 但日志里写 `done` 的那一刻，产物长什么样、后来有没有被改过，没有任何凭据。 doneproof 把 done 变成**印章**：先过断言，再给产物算哈希，事后随时复查。夜班流水线 2026-12-09 自动产出，未过人工过目。
+
+```bash
+python -m doneproof check examples/digest.spec.json         # 只判定，不盖章
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
