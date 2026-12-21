@@ -193,6 +193,15 @@ python -m doneproof check examples/digest.spec.json         # 只判定，不盖
 python triage.py "机房网络拓扑和跨区链路"
 ```
 
+
+### [skill-validated-gate](https://github.com/uppercrusteve/skill-validated-gate)
+
+给 skill 目录里的 `validated` 位装一条证据链。位子谁都能自己盖，盖了要能拿出东西。夜班流水线 2026-12-10 自动产出，未过人工过目。
+
+```bash
+python validated_gate.py scan examples
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达

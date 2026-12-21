@@ -142,5 +142,11 @@
     "group": "夜班",
     "tests": 23,
     "blurb": "「画个图」这句话里缺的那一步：先定画哪种，再动手"
+  },
+  {
+    "repo": "skill-validated-gate",
+    "group": "夜班",
+    "tests": 25,
+    "blurb": "给 skill 目录里的 `validated` 位装一条证据链"
   }
 ]
