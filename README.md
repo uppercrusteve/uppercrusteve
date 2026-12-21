@@ -238,6 +238,15 @@ python collision.py --root path/to/skills
 python claim_replay.py audit fixtures/good.md          # pass，退出码 0
 ```
 
+
+### [iconstyle-drift](https://github.com/uppercrusteve/iconstyle-drift)
+
+图标集最怕的不是画得丑，是第二版就不是一套了。线宽悄悄从 1.5 变 3，调色板里混进一个正红， 圆角从 2 跳到 6 —— 单张都说得过去，放一起就露馅。夜班流水线 2026-12-12 自动产出，未过人工过目。
+
+```bash
+python iconstyle.py sample fixtures/corpus -o /tmp/style.json
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
