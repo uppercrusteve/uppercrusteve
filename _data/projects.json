@@ -148,5 +148,11 @@
     "group": "夜班",
     "tests": 25,
     "blurb": "给 skill 目录里的 `validated` 位装一条证据链"
+  },
+  {
+    "repo": "license-tier-harness",
+    "group": "夜班",
+    "tests": 28,
+    "blurb": "一个许可是能直接搬代码、只能隔离着搬、还是只能重写——分三档，配一套能回归的夹具"
   }
 ]

@@ -202,6 +202,15 @@ python triage.py "机房网络拓扑和跨区链路"
 python validated_gate.py scan examples
 ```
 
+
+### [license-tier-harness](https://github.com/uppercrusteve/license-tier-harness)
+
+一个许可是能直接搬代码、只能隔离着搬、还是只能重写——分三档，配一套能回归的夹具。夜班流水线 2026-12-10 自动产出，未过人工过目。
+
+```bash
+python tier.py "Apache-2.0"
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
