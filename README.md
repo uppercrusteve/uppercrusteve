@@ -269,6 +269,15 @@ python iconstyle.py sample fixtures/corpus -o /tmp/style.json
 python -m oncecycle run --state /tmp/s.json --feed /tmp/units.txt --sink /tmp/out.log
 ```
 
+
+### [colorproof](https://github.com/uppercrusteve/colorproof)
+
+给论文、海报和汇报图表做投稿前的配色体检：模拟三种色觉缺陷与灰度打印，并检查每个颜色在指定背景上的对比度；零依赖、离线、可进 CI。夜班流水线 2026-12-22 自动产出，未过人工过目。
+
+```bash
+python colorproof.py "#d62728,#2ca02c"          # 红绿两色：绿色盲模拟下会报 FAIL
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
