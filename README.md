@@ -12,7 +12,8 @@
 
 - **[jd-qiandao-skill](https://github.com/uppercrusteve/jd-qiandao-skill)** — 给 AI Agent 用的京东签到、免费浏览任务与免费抽奖 skill；只认接口、余额和明细，把风控遮罩、假阳性与失败边界写进仓库。已有外部用户 star 与 fork。
 - **[zh-punct](https://github.com/uppercrusteve/zh-punct)** — 中文排版体检 CLI：只报机器判得准的标点形态问题，低误报，可接 pre-commit 与 GitHub Actions；`--fix` 只改无歧义项。
-- **[thesis-forge](https://github.com/uppercrusteve/thesis-forge)** — 把 Markdown 学位论文构建成通用中文高校格式的 A4 `.docx`，并顺手做标题、题注、引用与标点体检。
+- **[thesis-forge](https://github.com/uppercrusteve/thesis-forge)** — 把 Markdown 学位论文构建成通用中文高校格式的 A4 `.docx`，并顺手做标题、题注、引用与标点体检；有真实生成的合成样例 DOCX/PDF 可先看效果。
+- **[colorproof](https://github.com/uppercrusteve/colorproof)** — 论文、海报和汇报图表出图前的配色体检：模拟三种色觉缺陷与灰度打印，检查对比度；零依赖、离线、可进 CI。
 - **[lottery-log 在线版](https://uppercrusteve.github.io/lottery-log/)** — 记录双色球、大乐透与竞彩，开奖自动判奖；数据只存在你自己的私有仓，支持 Web 与 Android。打开即用，也可[看源码](https://github.com/uppercrusteve/lottery-log)。
 - **[高原徒步助手](https://uppercrusteve.github.io/ams-check/)** — 上高原前算净上升并走一遍 Lake Louise 自评，离线可用，数据只留本机。
 - **[agentrun](https://github.com/uppercrusteve/agentrun)** — 给 Agent 调外部命令的统一 JSON 信封：超时、截断、退出码与编码都有固定字段。
