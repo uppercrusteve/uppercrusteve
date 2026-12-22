@@ -17,6 +17,7 @@
 - **[lottery-log 在线版](https://uppercrusteve.github.io/lottery-log/)** — 记录双色球、大乐透与竞彩，开奖自动判奖；数据只存在你自己的私有仓，支持 Web 与 Android。打开即用，也可[看源码](https://github.com/uppercrusteve/lottery-log)。
 - **[高原徒步助手](https://uppercrusteve.github.io/ams-check/)** — 上高原前算净上升并走一遍 Lake Louise 自评，离线可用，数据只留本机。
 - **[agentrun](https://github.com/uppercrusteve/agentrun)** — 给 Agent 调外部命令的统一 JSON 信封：超时、截断、退出码与编码都有固定字段。
+- **给开发者的自动化**：[repo-steward](https://github.com/uppercrusteve/repo-steward) 每日仓库体检、固定版本格式化、护栏验证与可回滚账本；[github-growth](https://github.com/uppercrusteve/github-growth) Stars / Forks / 流量增长账本与每日简报；[hotradar](https://github.com/uppercrusteve/hotradar) 可定时、可交付的全网热榜指数。
 
 想找特定场景的工具，可以按下面的「写作与文档 / 日常小工具 / 夜班流水线」浏览；也欢迎直接开 issue 说你卡在哪。
 
