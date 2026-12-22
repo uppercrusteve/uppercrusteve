@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="858" viewBox="0 0 1280 858" role="img" aria-label="Portfolio data: 20 repositories, 675 tests, 4 green builds">
-<rect width="1280" height="858" rx="10" fill="#0E1116"/>
-<rect x="0.5" y="0.5" width="1279" height="857" rx="10" fill="none" stroke="#1E242C"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1266" viewBox="0 0 1280 1266" role="img" aria-label="Portfolio data: 32 repositories, 1022 tests, 5 green builds">
+<rect width="1280" height="1266" rx="10" fill="#0E1116"/>
+<rect x="0.5" y="0.5" width="1279" height="1265" rx="10" fill="none" stroke="#1E242C"/>
 <text x="36" y="44" font-family="'Microsoft YaHei',sans-serif" font-size="15" fill="#F2EAD8">仓库数据 · 由 Actions 每天生成，不手改</text>
-<text x="36" y="66" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">最近更新 2026-12-21 19:19 UTC</text>
-<text x="36" y="104" font-family="'Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#F2EAD8">20 个仓库</text>
+<text x="36" y="66" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">最近更新 2026-12-22 07:41 UTC</text>
+<text x="36" y="104" font-family="'Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#F2EAD8">32 个仓库</text>
 <text x="36" y="120" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#7E8894">全部公开</text>
-<text x="336" y="104" font-family="'Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#F2EAD8">675 项测试</text>
+<text x="336" y="104" font-family="'Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#F2EAD8">1022 项测试</text>
 <text x="336" y="120" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#7E8894">pytest + vitest</text>
-<text x="636" y="104" font-family="'Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#F2EAD8">4/20 CI 通过</text>
+<text x="636" y="104" font-family="'Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#F2EAD8">5/32 CI 通过</text>
 <text x="636" y="120" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#7E8894">main 分支最近一次</text>
 <text x="936" y="104" font-family="'Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#F2EAD8">0 stars</text>
 <text x="936" y="120" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#7E8894">实时</text>
@@ -141,5 +141,83 @@
 <text x="1090" y="804" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
 <text x="1128" y="804" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
 <text x="1224" y="804" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
-<text x="36" y="842" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762">测试数取自各仓库测试文件，CI 状态取自最近一次工作流运行；星标与推送时间为 GitHub API 实时值。</text>
+<rect x="28" y="817" width="1224" height="30" rx="5" fill="#131820"/>
+<text x="40" y="838" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">offline-lint</text>
+<text x="238" y="838" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">「自包含」在 README 里是形容词，在别人机器上是运气</text>
+<text x="1010" y="838" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">22 tests</text>
+<text x="1090" y="838" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="838" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="838" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<text x="40" y="872" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">verbatim</text>
+<text x="238" y="872" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">摘要通病是形容词当证据：「显著提升」「高度一致」「相当扎实」</text>
+<text x="1010" y="872" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">39 tests</text>
+<text x="1090" y="872" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="872" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="872" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<rect x="28" y="885" width="1224" height="30" rx="5" fill="#131820"/>
+<text x="40" y="906" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">doneproof</text>
+<text x="238" y="906" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">「做完了」是这套东西里最便宜的一句话：一行 `grep`、一句自评、一个勾选框，都能让它成立</text>
+<text x="1010" y="906" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">32 tests</text>
+<text x="1090" y="906" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="906" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="906" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<text x="40" y="940" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">diagram-type-triage</text>
+<text x="238" y="940" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">「画个图」这句话里缺的那一步：先定画哪种，再动手</text>
+<text x="1010" y="940" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">23 tests</text>
+<text x="1090" y="940" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="940" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="940" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<rect x="28" y="953" width="1224" height="30" rx="5" fill="#131820"/>
+<text x="40" y="974" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">skill-validated-gate</text>
+<text x="238" y="974" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">给 skill 目录里的 `validated` 位装一条证据链</text>
+<text x="1010" y="974" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">25 tests</text>
+<text x="1090" y="974" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="974" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="974" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<text x="40" y="1008" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">license-tier-harness</text>
+<text x="238" y="1008" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">一个许可是能直接搬代码、只能隔离着搬、还是只能重写——分三档，配一套能回归的夹具</text>
+<text x="1010" y="1008" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">28 tests</text>
+<text x="1090" y="1008" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="1008" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="1008" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<rect x="28" y="1021" width="1224" height="30" rx="5" fill="#131820"/>
+<text x="40" y="1042" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">single-source-forge</text>
+<text x="238" y="1042" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">一份 skill 单源，校验过了才分发成多个工具的变体</text>
+<text x="1010" y="1042" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">40 tests</text>
+<text x="1090" y="1042" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="1042" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="1042" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<text x="40" y="1076" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">trigger-collision-lint</text>
+<text x="238" y="1076" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">skill 越装越多之后，先坏的不是能力，是装载：三个 skill 的 description 都在喊「pdf 表格」，</text>
+<text x="1010" y="1076" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">41 tests</text>
+<text x="1090" y="1076" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="1076" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="1076" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<rect x="28" y="1089" width="1224" height="30" rx="5" fill="#131820"/>
+<text x="40" y="1110" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">claim-replay</text>
+<text x="238" y="1110" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">「审完了」最省的写法是交一篇报告</text>
+<text x="1010" y="1110" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">22 tests</text>
+<text x="1090" y="1110" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="1110" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="1110" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<text x="40" y="1144" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">iconstyle-drift</text>
+<text x="238" y="1144" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">图标集最怕的不是画得丑，是第二版就不是一套了</text>
+<text x="1010" y="1144" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">35 tests</text>
+<text x="1090" y="1144" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="1144" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="1144" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<rect x="28" y="1157" width="1224" height="30" rx="5" fill="#131820"/>
+<text x="40" y="1178" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">oncecycle</text>
+<text x="238" y="1178" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">周期任务最贵的 bug 不是跑错，是**重跑**：发过的文章再发一遍、处理过的词再起草一遍、确认过的记录再覆盖一遍</text>
+<text x="1010" y="1178" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">23 tests</text>
+<text x="1090" y="1178" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="1178" font-family="sans-serif" font-size="13" fill="#4E5762">–</text>
+<text x="1224" y="1178" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<text x="40" y="1212" font-family="'Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#F2EAD8">colorproof</text>
+<text x="238" y="1212" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894">给论文、海报和汇报图表做投稿前的配色体检：模拟三种色觉缺陷与灰度打印，并检查每个颜色在指定背景上的对比度；零依赖、离线、</text>
+<text x="1010" y="1212" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">17 tests</text>
+<text x="1090" y="1212" font-family="'Microsoft YaHei',sans-serif" font-size="12" fill="#7E8894" text-anchor="end">0 ★</text>
+<text x="1128" y="1212" font-family="sans-serif" font-size="13" fill="#5FA97C">✓</text>
+<text x="1224" y="1212" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762" text-anchor="end">今天</text>
+<text x="36" y="1250" font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#4E5762">测试数取自各仓库测试文件，CI 状态取自最近一次工作流运行；星标与推送时间为 GitHub API 实时值。</text>
 </svg>
