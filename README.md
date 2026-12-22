@@ -1,5 +1,11 @@
 ![uppercrusteve — 定时流水线 · 数据抓取与清洗](./assets/hero.svg)
 
+> ### ChataiPro API · Qwen4 免费体验 · 付费主推 Uncensored 取向的 DeepSeek V4 Flash
+>
+> 想找一个回答边界更宽的模型？先[注册账号](https://api.chataipro.ccwu.cc/register) **免费体验 Qwen4 引流入口**；需要更少设限的对话风格，可了解付费主打的 **Uncensored 取向 DeepSeek V4 Flash**。
+>
+> **注意：不是全站免费。** Qwen4 免费范围以站内说明及邮件确认为准；付费模型当前**没有开通自助充值**，必须通过邮件联系 **uppercrusteve@gmail.com** 充值。[注册入口](https://api.chataipro.ccwu.cc/register) · [邮件咨询充值](mailto:uppercrusteve@gmail.com?subject=ChataiPro%20API%20充值咨询) · [推广详情与 FAQ](https://uppercrusteve.github.io/chataipro-api/)
+
 做信息化：定时采集、数据清洗、流水线门禁。工具是我干活的法子——每道容易出错的工序先手工做一遍，再固化成能复算、能测、断在哪能续跑的代码。夜里机器空着就跑采集和校验，白天只处理需要人判断的那一小截。
 
 手上三块：夜间空窗里跑的采集—筛选—校验—发布流水线；多源抓取、编码清洗与快照留档，源挂了标记不停机；单位侧的网络与模型网关接入、环境核验、账号和元数据整理。
