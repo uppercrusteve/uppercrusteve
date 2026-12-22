@@ -286,6 +286,15 @@ python -m oncecycle run --state /tmp/s.json --feed /tmp/units.txt --sink /tmp/ou
 python colorproof.py "#d62728,#2ca02c"          # 红绿两色：绿色盲模拟下会报 FAIL
 ```
 
+
+### [har2client](https://github.com/uppercrusteve/har2client)
+
+把浏览器 DevTools 导出的 HAR 里的 JSON API 调用转成可运行的单文件类型化 Python 客户端：离线、零第三方依赖、不调用 LLM。夜班流水线 2026-12-23 自动产出，未过人工过目。
+
+```bash
+python har2client.py capture.har -o client.py
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
