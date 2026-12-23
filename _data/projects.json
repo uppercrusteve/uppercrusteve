@@ -220,5 +220,11 @@
     "group": "夜班",
     "tests": 59,
     "blurb": "结论前置的 Agent 回复结构体检：离线、零依赖、确定性的 Python 3."
+  },
+  {
+    "repo": "coldcheck",
+    "group": "夜班",
+    "tests": 86,
+    "blurb": "[!"
   }
 ]

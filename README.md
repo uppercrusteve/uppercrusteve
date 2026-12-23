@@ -331,6 +331,15 @@ python agentready.py path/to/site_dist              # 审计目录（最多 30 �
 python answerfirst.py reply.md                 # 中文报告
 ```
 
+
+### [coldcheck](https://github.com/uppercrusteve/coldcheck)
+
+[![CI](https://github.com/uppercrusteve/coldcheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/uppercrusteve/coldcheck/actions/workflows/ci.yml)。夜班流水线 2026-12-24 自动产出，未过人工过目。
+
+```bash
+python -m coldcheck examples/draft.json
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
