@@ -313,6 +313,15 @@ python -m jumpfit --config examples/forgiving_gap.json
 python -m skilldisclose README.md
 ```
 
+
+### [agentready](https://github.com/uppercrusteve/agentready)
+
+离线、确定性、只读的站点审计器：检查一个静态网站对 AI Agent 是否**可读、可解析、可操作**，给出带 `文件:行:列` 证据的具体缺口——不是泛泛 SEO lint，也不执行 JavaScript。夜班流水线 2026-12-24 自动产出，未过人工过目。
+
+```bash
+python agentready.py path/to/site_dist              # 审计目录（最多 30 个 HTML 页，index 优先）
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
