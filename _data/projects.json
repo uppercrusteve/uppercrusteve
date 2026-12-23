@@ -202,5 +202,11 @@
     "group": "夜班",
     "tests": 49,
     "blurb": "[!"
+  },
+  {
+    "repo": "skilldisclose",
+    "group": "夜班",
+    "tests": 50,
+    "blurb": "[!"
   }
 ]

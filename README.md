@@ -304,6 +304,15 @@ python har2client.py capture.har -o client.py
 python -m jumpfit --config examples/forgiving_gap.json
 ```
 
+
+### [skilldisclose](https://github.com/uppercrusteve/skilldisclose)
+
+[![CI](https://github.com/uppercrusteve/skilldisclose/actions/workflows/ci.yml/badge.svg)](https://github.com/uppercrusteve/skilldisclose/actions/workflows/ci.yml)。夜班流水线 2026-12-23 自动产出，未过人工过目。
+
+```bash
+python -m skilldisclose README.md
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
