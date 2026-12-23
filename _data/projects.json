@@ -196,5 +196,11 @@
     "group": "夜班",
     "tests": 9,
     "blurb": "把浏览器 DevTools 导出的 HAR 里的 JSON API 调用转成可运行的单文件类型化 Python 客户端："
+  },
+  {
+    "repo": "jumpfit",
+    "group": "夜班",
+    "tests": 49,
+    "blurb": "[!"
   }
 ]

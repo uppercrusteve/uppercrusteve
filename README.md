@@ -295,6 +295,15 @@ python colorproof.py "#d62728,#2ca02c"          # 红绿两色：绿色盲模拟
 python har2client.py capture.har -o client.py
 ```
 
+
+### [jumpfit](https://github.com/uppercrusteve/jumpfit)
+
+[![CI](https://github.com/uppercrusteve/jumpfit/actions/workflows/ci.yml/badge.svg)](https://github.com/uppercrusteve/jumpfit/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.12%20%7C%203.13-blue.svg)](#测试与-ci) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](。夜班流水线 2026-12-23 自动产出，未过人工过目。
+
+```bash
+python -m jumpfit --config examples/forgiving_gap.json
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
