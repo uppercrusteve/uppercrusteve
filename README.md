@@ -322,6 +322,15 @@ python -m skilldisclose README.md
 python agentready.py path/to/site_dist              # 审计目录（最多 30 个 HTML 页，index 优先）
 ```
 
+
+### [answerfirst](https://github.com/uppercrusteve/answerfirst)
+
+结论前置的 Agent 回复结构体检：离线、零依赖、确定性的 Python 3.10+ CLI/库。输入一段 Agent 回复（Markdown 或纯文本），输出可解释的结构指标、分数/等级与带行号/字符位置的告警。夜班流水线 2026-12-24 自动产出，未过人工过目。
+
+```bash
+python answerfirst.py reply.md                 # 中文报告
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
