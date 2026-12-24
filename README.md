@@ -384,11 +384,11 @@ zh-punct draft.md
 ## 最近发布
 
 <!-- releases:start -->
-- [har2client v0.1.0](https://github.com/uppercrusteve/har2client/releases/tag/v0.1.0) — 2026-12-22
-- [colorproof v0.1.0](https://github.com/uppercrusteve/colorproof/releases/tag/v0.1.0) — 2026-12-22
-- [zh-punct v0.1.1](https://github.com/uppercrusteve/zh-punct/releases/tag/v0.1.1) — 2026-12-21
-- [thesis-forge v0.1.1](https://github.com/uppercrusteve/thesis-forge/releases/tag/v0.1.1) — 2026-12-21
-- [zh-punct v0.1.0](https://github.com/uppercrusteve/zh-punct/releases/tag/v0.1.0) — 2026-11-19
+- [skilldisclose v0.1.0](https://github.com/uppercrusteve/skilldisclose/releases/tag/v0.1.0) — 2026-12-23
+- [jumpfit v0.1.0](https://github.com/uppercrusteve/jumpfit/releases/tag/v0.1.0) — 2026-12-23
+- [coldcheck v0.1.1](https://github.com/uppercrusteve/coldcheck/releases/tag/v0.1.1) — 2026-12-23
+- [coldcheck v0.1.0](https://github.com/uppercrusteve/coldcheck/releases/tag/v0.1.0) — 2026-12-23
+- [answerfirst v0.1.0](https://github.com/uppercrusteve/answerfirst/releases/tag/v0.1.0) — 2026-12-23
 <!-- releases:end -->
 
 ## 怎么做事
