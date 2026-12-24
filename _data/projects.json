@@ -226,5 +226,11 @@
     "group": "夜班",
     "tests": 86,
     "blurb": "[!"
+  },
+  {
+    "repo": "captionfit",
+    "group": "夜班",
+    "tests": 31,
+    "blurb": "给短视频创作者的 **SRT 字幕可读性体检**：零依赖、离线、确定性的 Python 3."
   }
 ]

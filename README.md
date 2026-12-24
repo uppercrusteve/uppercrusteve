@@ -340,6 +340,15 @@ python answerfirst.py reply.md                 # 中文报告
 python -m coldcheck examples/draft.json
 ```
 
+
+### [captionfit](https://github.com/uppercrusteve/captionfit)
+
+给短视频创作者的 **SRT 字幕可读性体检**：零依赖、离线、确定性的 Python 3.10+ 命令行工具 / 库。它不替你“优化上热门”，只回答一个可验证的问题——**观众来得及读完你的字幕吗？** 逐条给出时长、加权字数、CPS 阅读速度、行宽、与下一条的间隙/重叠，并用中文报告列出** cue 编号、时间段、证据、修改建议**。夜班流水线 2026-12-25 自动产出，未过人工过目。
+
+```bash
+python captionfit.py demo.srt                              # 中文文本报告
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
