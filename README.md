@@ -358,6 +358,15 @@ python captionfit.py demo.srt                              # 中文文本报告
 python -m jobgap --resume resume.txt --jd jd.txt
 ```
 
+
+### [pricelift](https://github.com/uppercrusteve/pricelift)
+
+把订阅付费墙 A/B 实验、涨价保本线和样本量规划算清楚的确定性离线 CLI：以**净收入/用户（NRPU）**为主指标给出 SHIP / HOLD / ROLLBACK，不靠模型心算。夜班流水线 2026-12-25 自动产出，未过人工过目。
+
+```bash
+python pricelift.py breakeven --old-price 6.99 --new-price 8.99 --old-conv 0.08 --fee 0.15
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
