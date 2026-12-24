@@ -349,6 +349,15 @@ python -m coldcheck examples/draft.json
 python captionfit.py demo.srt                              # 中文文本报告
 ```
 
+
+### [jobgap](https://github.com/uppercrusteve/jobgap)
+
+把简历/经历文本和岗位描述放在一起，给出一份**可解释的字面匹配差距报告**：哪些要求被哪些词、哪一行简历命中，哪些要求没有找到字面证据，以及一个透明的覆盖率。离线、确定性、零依赖、Python 3.10+。夜班流水线 2026-12-25 自动产出，未过人工过目。
+
+```bash
+python -m jobgap --resume resume.txt --jd jd.txt
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
