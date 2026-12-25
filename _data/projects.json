@@ -268,5 +268,11 @@
     "group": "夜班",
     "tests": 67,
     "blurb": "[!"
+  },
+  {
+    "repo": "schemadiff",
+    "group": "夜班",
+    "tests": 224,
+    "blurb": "[!"
   }
 ]

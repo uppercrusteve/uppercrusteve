@@ -403,6 +403,15 @@ python slocredit.py budget --target 99.9 --window 30 --good 43200 --total 43210
 python -m logscrub app.log > app.clean.log
 ```
 
+
+### [schemadiff](https://github.com/uppercrusteve/schemadiff)
+
+[![CI](https://github.com/uppercrusteve/schemadiff/actions/workflows/ci.yml/badge.svg)](https://github.com/uppercrusteve/schemadiff/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)。夜班流水线 2026-12-26 自动产出，未过人工过目。
+
+```bash
+python -m schemadiff examples/user-v1.json examples/user-v2.json
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
