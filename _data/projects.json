@@ -262,5 +262,11 @@
     "group": "夜班",
     "tests": 16,
     "blurb": "离线、确定性的 SRE 可靠性算术 CLI：算清 SLO 还剩多少错误预算、当前 burn rate、多久会烧完，并给出"
+  },
+  {
+    "repo": "logscrub",
+    "group": "夜班",
+    "tests": 67,
+    "blurb": "[!"
   }
 ]
