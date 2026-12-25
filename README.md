@@ -412,11 +412,11 @@ zh-punct draft.md
 ## 最近发布
 
 <!-- releases:start -->
+- [pricelift v0.1.0](https://github.com/uppercrusteve/pricelift/releases/tag/v0.1.0) — 2026-12-24
+- [jobgap v0.1.0](https://github.com/uppercrusteve/jobgap/releases/tag/v0.1.0) — 2026-12-24
+- [captionfit v0.1.0](https://github.com/uppercrusteve/captionfit/releases/tag/v0.1.0) — 2026-12-24
 - [skilldisclose v0.1.0](https://github.com/uppercrusteve/skilldisclose/releases/tag/v0.1.0) — 2026-12-23
 - [jumpfit v0.1.0](https://github.com/uppercrusteve/jumpfit/releases/tag/v0.1.0) — 2026-12-23
-- [coldcheck v0.1.1](https://github.com/uppercrusteve/coldcheck/releases/tag/v0.1.1) — 2026-12-23
-- [coldcheck v0.1.0](https://github.com/uppercrusteve/coldcheck/releases/tag/v0.1.0) — 2026-12-23
-- [answerfirst v0.1.0](https://github.com/uppercrusteve/answerfirst/releases/tag/v0.1.0) — 2026-12-23
 <!-- releases:end -->
 
 ## 怎么做事
