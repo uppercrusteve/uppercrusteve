@@ -274,5 +274,11 @@
     "group": "夜班",
     "tests": 224,
     "blurb": "[!"
+  },
+  {
+    "repo": "canvascheck",
+    "group": "夜班",
+    "tests": 78,
+    "blurb": "[!"
   }
 ]

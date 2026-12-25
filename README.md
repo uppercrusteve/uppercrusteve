@@ -412,6 +412,15 @@ python -m logscrub app.log > app.clean.log
 python -m schemadiff examples/user-v1.json examples/user-v2.json
 ```
 
+
+### [canvascheck](https://github.com/uppercrusteve/canvascheck)
+
+[![CI](https://github.com/uppercrusteve/canvascheck/actions/workflows/ci.yml/badge.svg)](https://github.com/uppercrusteve/canvascheck/actions/workflows/ci.yml)。夜班流水线 2026-12-26 自动产出，未过人工过目。
+
+```bash
+python -m canvascheck --version
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
