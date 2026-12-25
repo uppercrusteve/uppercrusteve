@@ -385,6 +385,15 @@ python -m bvhcheck examples/synthetic_reach.bvh
 python -m diffscope --version
 ```
 
+
+### [slocredit](https://github.com/uppercrusteve/slocredit)
+
+离线、确定性的 SRE 可靠性算术 CLI：算清 SLO 还剩多少错误预算、当前 burn rate、多久会烧完，并给出多窗口多燃烧率告警的阈值规划——纯标准库、不联网、不调用模型。夜班流水线 2026-12-26 自动产出，未过人工过目。
+
+```bash
+python slocredit.py budget --target 99.9 --window 30 --good 43200 --total 43210
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
