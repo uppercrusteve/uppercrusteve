@@ -376,6 +376,15 @@ python pricelift.py breakeven --old-price 6.99 --new-price 8.99 --old-conv 0.08 
 python -m bvhcheck examples/synthetic_reach.bvh
 ```
 
+
+### [diffscope](https://github.com/uppercrusteve/diffscope)
+
+[![CI](https://github.com/uppercrusteve/diffscope/actions/workflows/ci.yml/badge.svg)](https://github.com/uppercrusteve/diffscope/actions/workflows/ci.yml)。夜班流水线 2026-12-26 自动产出，未过人工过目。
+
+```bash
+python -m diffscope --version
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达

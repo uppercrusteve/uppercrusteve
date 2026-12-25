@@ -250,5 +250,11 @@
     "group": "夜班",
     "tests": 45,
     "blurb": "[!"
+  },
+  {
+    "repo": "diffscope",
+    "group": "夜班",
+    "tests": 86,
+    "blurb": "[!"
   }
 ]
