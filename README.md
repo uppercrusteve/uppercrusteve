@@ -367,6 +367,15 @@ python -m jobgap --resume resume.txt --jd jd.txt
 python pricelift.py breakeven --old-price 6.99 --new-price 8.99 --old-conv 0.08 --fee 0.15
 ```
 
+
+### [bvhcheck](https://github.com/uppercrusteve/bvhcheck)
+
+[![CI](https://github.com/uppercrusteve/bvhcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/uppercrusteve/bvhcheck/actions/workflows/ci.yml)。夜班流水线 2026-12-26 自动产出，未过人工过目。
+
+```bash
+python -m bvhcheck examples/synthetic_reach.bvh
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
