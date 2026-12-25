@@ -87,7 +87,17 @@
       "license": "",
       "pushed": "2026-12-23",
       "full_name": "cclank/news-aggregator-skill"
+    },
+    "oil-oil/oil-video": {
+      "first_seen": "2026-12-25",
+      "stars": 51,
+      "last_seen": "2026-12-25",
+      "reason": "new",
+      "desc": "AI motion graphics & video skill for Claude Code, Codex & Cursor — Infinite Whiteboard, macOS & iOS styles (MIT), plus Pro styles & voiceover visuals. 给 AI Agent 用的多风格动效视频 Skill。",
+      "license": "MIT",
+      "pushed": "2026-12-25",
+      "full_name": "oil-oil/oil-video"
     }
   },
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
