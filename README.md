@@ -439,6 +439,15 @@ python cmdguard.py "rm -rf /"
 python -m gedcomcheck examples/example.ged
 ```
 
+
+### [runwaycalc](https://github.com/uppercrusteve/runwaycalc)
+
+离线、确定性的创业公司现金跑道计算器：给定现金、月收入、月增长率、月支出与可选融资，算可用跑道月数、盈亏平衡月份、到盈亏平衡前的资金缺口，以及一组透明的下行情景敏感性——纯标准库、不联网、不调用模型、不是财务建议。夜班流水线 2026-12-27 自动产出，未过人工过目。
+
+```bash
+python runwaycalc.py --cash 100000 --revenue 0 --growth-pct 0 --expenses 10000 --months 24
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
