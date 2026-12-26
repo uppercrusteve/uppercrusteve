@@ -421,6 +421,15 @@ python -m schemadiff examples/user-v1.json examples/user-v2.json
 python -m canvascheck --version
 ```
 
+
+### [cmdguard](https://github.com/uppercrusteve/cmdguard)
+
+[![CI](https://github.com/uppercrusteve/cmdguard/actions/workflows/ci.yml/badge.svg)](https://github.com/uppercrusteve/cmdguard/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.12%20%7C%203.13-3776AB) ![dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen) ![lice。夜班流水线 2026-12-27 自动产出，未过人工过目。
+
+```bash
+python cmdguard.py "rm -rf /"
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达

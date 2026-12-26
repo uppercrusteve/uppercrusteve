@@ -280,5 +280,11 @@
     "group": "夜班",
     "tests": 78,
     "blurb": "[!"
+  },
+  {
+    "repo": "cmdguard",
+    "group": "夜班",
+    "tests": 34,
+    "blurb": "[!"
   }
 ]
