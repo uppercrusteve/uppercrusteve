@@ -430,6 +430,15 @@ python -m canvascheck --version
 python cmdguard.py "rm -rf /"
 ```
 
+
+### [gedcomcheck](https://github.com/uppercrusteve/gedcomcheck)
+
+[![CI](https://github.com/uppercrusteve/gedcomcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/uppercrusteve/gedcomcheck/actions/workflows/ci.yml)。夜班流水线 2026-12-27 自动产出，未过人工过目。
+
+```bash
+python -m gedcomcheck examples/example.ged
+```
+
 <!-- autopub:end -->
 
 ## 同类技能雷达
